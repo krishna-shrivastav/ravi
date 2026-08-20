@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ravi Prakash — Meta Ads & Lead Generation Freelancer helping businesses build better advertising campaigns.">
+  <title>Ravi Prakash | Meta Ads & Lead Generation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3483243271853735');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3483243271853735&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+</head>
+<body>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <header class="nav">
+    <a class="logo" href="#home">RAVI<span>.</span></a>
+    <button class="menu" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> META ADS & PERFORMANCE MARKETING</div>
+        <h1>Turn your ad budget into <em>business growth.</em></h1>
+        <p class="hero-text">
+          I help businesses reach the right audience through Meta Ads, lead generation,
+          creative testing and performance-focused campaign optimization.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Get a Free Strategy Call <b>→</b></a>
+          <a class="btn ghost" href="#work">View My Work</a>
+        </div>
+        <div class="mini-proof">
+          <div><strong>Meta Ads</strong><span>Campaign Strategy</span></div>
+          <div><strong>Lead Gen</strong><span>Customer Acquisition</span></div>
+          <div><strong>Testing</strong><span>Continuous Optimization</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card-top"><span>Campaign Overview</span><span class="live">● LIVE</span></div>
+        <div class="metric-main">
+          <span>Campaign Performance</span>
+          <strong>Built for your goals</strong>
+        </div>
+        <div class="chart">
+          <div class="bar b1"></div><div class="bar b2"></div><div class="bar b3"></div>
+          <div class="bar b4"></div><div class="bar b5"></div><div class="bar b6"></div>
+          <div class="bar b7"></div><div class="bar b8"></div><div class="bar b9"></div>
+        </div>
+        <div class="metrics">
+          <div><span>Audience</span><b>Targeted</b></div>
+          <div><span>Creatives</span><b>Tested</b></div>
+          <div><span>Optimization</span><b>Data-led</b></div>
+        </div>
+        <div class="floating-tag">✦ Strategy + Creative + Data</div>
+      </div>
+    </section>
+
+    <section class="trust section">
+      <p>WHAT I FOCUS ON</p>
+      <div class="trust-row">
+        <span>Meta Ads</span><span>Lead Generation</span><span>Audience Research</span>
+        <span>Creative Testing</span><span>Campaign Optimization</span>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span></span> SERVICES</div>
+          <h2>Everything your campaign needs.</h2>
+        </div>
+        <p>From research to optimization, I focus on building an advertising system around your business objective.</p>
+      </div>
+      <div class="grid services">
+        <article class="service"><div class="icon">01</div><h3>Meta Ads Management</h3><p>Campaign setup, structure, targeting and ongoing management for Facebook and Instagram.</p></article>
+        <article class="service"><div class="icon">02</div><h3>Lead Generation</h3><p>Campaign strategies designed to attract relevant enquiries rather than simply chase clicks.</p></article>
+        <article class="service"><div class="icon">03</div><h3>Audience Research</h3><p>Research and testing of customer segments, interests, behaviors and messaging angles.</p></article>
+        <article class="service"><div class="icon">04</div><h3>Ad Creative Strategy</h3><p>Hooks, copy and creative concepts built for testing and learning what resonates.</p></article>
+        <article class="service"><div class="icon">05</div><h3>Campaign Optimization</h3><p>Performance monitoring and practical improvements based on campaign data.</p></article>
+        <article class="service"><div class="icon">06</div><h3>Retargeting</h3><p>Reconnect with people who already interacted with your brand and move them toward action.</p></article>
+      </div>
+    </section>
+
+    <section id="process" class="section process-section">
+      <div class="section-head">
+        <div><div class="eyebrow"><span></span> MY PROCESS</div><h2>Simple. Strategic. Measurable.</h2></div>
+      </div>
+      <div class="process">
+        <div><b>01</b><h3>Understand</h3><p>Business, offer, customer and campaign goal.</p></div>
+        <div><b>02</b><h3>Research</h3><p>Audience, competitors and creative opportunities.</p></div>
+        <div><b>03</b><h3>Build</h3><p>Campaign structure, targeting, copy and creatives.</p></div>
+        <div><b>04</b><h3>Test</h3><p>Test audiences, creatives and messaging angles.</p></div>
+        <div><b>05</b><h3>Optimize</h3><p>Use data to improve what is working and cut what isn't.</p></div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <div><div class="eyebrow"><span></span> PORTFOLIO</div><h2>Selected work.</h2></div>
+        <p>Replace these placeholders with your real campaigns, screenshots and case studies as you build your freelancing portfolio.</p>
+      </div>
+      <div class="grid portfolio">
+        <article class="project">
+          <div class="project-visual"><span>CASE STUDY 01</span><strong>Lead Generation Campaign</strong></div>
+          <div class="project-body"><small>Meta Ads • Lead Gen</small><h3>Campaign Strategy & Testing</h3><p>Audience research, campaign structure, creative testing and optimization.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-visual second"><span>CASE STUDY 02</span><strong>Local Business Growth</strong></div>
+          <div class="project-body"><small>Meta Ads • Local Business</small><h3>Targeted Customer Acquisition</h3><p>A structured approach to reach relevant customers in a defined service area.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-visual third"><span>CASE STUDY 03</span><strong>Creative Testing</strong></div>
+          <div class="project-body"><small>Creative • Copy • Testing</small><h3>Finding Better Ad Angles</h3><p>Testing different hooks, messages and creative directions to learn what connects.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="about-card">
+        <div class="avatar">RP</div>
+        <div>
+          <div class="eyebrow"><span></span> ABOUT RAVI</div>
+          <h2>Marketing meets technology.</h2>
+          <p>
+            Hi, I'm Ravi Prakash — a B.Tech CSE student and digital marketer focused on
+            Meta Ads, lead generation and business growth. I enjoy combining marketing,
+            creative thinking and technology to solve real business problems.
+          </p>
+          <p class="muted">My approach is simple: understand the business first, build a clear strategy, test intelligently, and improve using data.</p>
+          <div class="skills"><span>Meta Ads</span><span>Lead Generation</span><span>Digital Marketing</span><span>Ad Copywriting</span><span>Audience Research</span><span>Campaign Optimization</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing">
+      <div class="section-head">
+        <div><div class="eyebrow"><span></span> STARTING PLANS</div><h2>Choose your starting point.</h2></div>
+        <p>Use these as starter packages. Customize the final scope after discussing the client's needs.</p>
+      </div>
+      <div class="grid price-grid">
+        <article class="price"><span>STARTER</span><h3>₹599</h3><p>For a simple campaign setup.</p><ul><li>Campaign setup</li><li>Basic audience research</li><li>Ad copy guidance</li><li>Initial optimization</li></ul><a href="#contact">Get Started →</a></article>
+        <article class="price featured"><div class="popular">POPULAR</div><span>GROWTH</span><h3>₹999</h3><p>For businesses ready to test and improve.</p><ul><li>Campaign management</li><li>Audience testing</li><li>Creative testing</li><li>Performance monitoring</li></ul><a href="#contact">Get Started →</a></article>
+        <article class="price"><span>PERFORMANCE</span><h3>Custom</h3><p>For ongoing campaigns and larger needs.</p><ul><li>Custom strategy</li><li>Multiple campaigns</li><li>Retargeting</li><li>Ongoing optimization</li></ul><a href="#contact">Discuss Project →</a></article>
+      </div>
+      <p class="price-note">* Advertising spend is separate from the management fee.</p>
+    </section>
+
+    <section class="section faq">
+      <div class="section-head"><div><div class="eyebrow"><span></span> FAQ</div><h2>Before we get started.</h2></div></div>
+      <details><summary>Do you work with all types of businesses?</summary><p>I can discuss your business and goals first, then suggest whether Meta Ads are a suitable channel.</p></details>
+      <details><summary>Is ad spend included in your fee?</summary><p>No. The advertising budget paid to Meta is separate from the service/management fee.</p></details>
+      <details><summary>Can you create the ad creatives?</summary><p>Yes, creative concepts, hooks and copy can be included depending on the selected package.</p></details>
+      <details><summary>Do you guarantee a specific number of leads?</summary><p>No. Advertising performance depends on the offer, market, audience, creative, budget and many other factors. I focus on testing and optimization rather than promising artificial numbers.</p></details>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-box">
+        <div class="eyebrow"><span></span> LET'S WORK TOGETHER</div>
+        <h2>Ready to get more from your ads?</h2>
+        <p>Tell me about your business, offer and advertising goal. Let's see what we can build.</p>
+        <div class="actions">
+          <!-- Replace the placeholder links below with your real WhatsApp/email -->
+          <a class="btn primary" href="https://wa.me/918922908803" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+          <a class="btn ghost" href="mailto:raviprakashchaurasiya55@gmail.com">Send Email</a>
+        </div>
+        <small>WhatsApp: +91 89229 08803 &nbsp;•&nbsp; Email: raviprakashchaurasiya55@gmail.com</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>RAVI<span>.</span></strong><p>Meta Ads • Lead Generation • Digital Marketing</p></div>
+    <p>© 2026 Ravi Prakash. Built for growth.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
